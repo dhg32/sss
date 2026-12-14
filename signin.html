@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sumer Cinema - Sign In</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <a href="index.html" class="brand">
+            <img src="images/sumer-logo.jpg" alt="Sumer Cinema Logo" class="brand-logo">
+            <span class="brand-name">Sumer Cinema</span>
+        </a>
+        <nav class="main-nav" aria-label="Main Navigation">
+            <a href="index.html">Home</a>
+            <a href="drama.html">Drama</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="signin.html" class="active">Sign In</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="auth-card">
+            <h1>Sign In</h1>
+            <p>Welcome back to Sumer Cinema</p>
+
+            <form id="signinForm">
+                <div class="form-group">
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" placeholder="example@email.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" placeholder="Enter your password" minlength="6" required>
+                </div>
+
+                <button type="submit" class="submit-btn">Sign In</button>
+            </form>
+            <p id="signinFeedback" class="form-feedback" aria-live="polite"></p>
+
+            <p class="switch-auth">Don't have an account? <a href="signup.html">Create Account</a></p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Sumer Cinema</h3>
+                <p>Experience the magic of the silver screen with 4K Laser projection and Dolby Atmos sound across Iraq.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home &amp; Action</a></li>
+                    <li><a href="drama.html">Drama Movies</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Info</h4>
+                <p>Baghdad, Iraq</p>
+                <p>Phone: +964 770 000 0000</p>
+                <p>Email: info@sumercinema.com</p>
+            </div>
+        </div>
+        <p class="footer-copy">&copy; 2026 Sumer Cinema. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

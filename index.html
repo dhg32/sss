@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sumer Cinema - Home &amp; Action Movies</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <a href="index.html" class="brand">
+            <img src="images/sumer-logo.jpg" alt="Sumer Cinema Logo" class="brand-logo">
+            <span class="brand-name">Sumer Cinema</span>
+        </a>
+        <nav class="main-nav" aria-label="Main Navigation">
+            <a href="index.html" class="active">Home</a>
+            <a href="drama.html">Drama</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="signin.html">Sign In</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="hero">
+            <div class="hero-content">
+                <h1>Welcome to Sumer Cinema</h1>
+                <p>Discover the latest international blockbusters in stunning 4K Laser projection, IMAX, and immersive Dolby Atmos surround sound.</p>
+                <div class="hero-actions">
+                    <a href="#whats-on" class="btn btn-primary">Explore Now Showing</a>
+                    <a href="#booking" class="btn btn-secondary">Book Your Ticket</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="services-highlights" id="services">
+            <h2>Our Services &amp; Highlights</h2>
+            <p class="section-subtitle">Premium entertainment experiences designed for true film lovers</p>
+            <div class="services-grid">
+                <article class="service-card">
+                    <h3>IMAX &amp; 4DX Screens</h3>
+                    <p>Giant curved screens with 4K Real Laser clarity and synchronized motion seats for total immersion.</p>
+                </article>
+                <article class="service-card">
+                    <h3>Dolby Atmos Sound</h3>
+                    <p>Multi-dimensional surround audio that places you directly inside every scene.</p>
+                </article>
+                <article class="service-card">
+                    <h3>VIP Luxury Lounges</h3>
+                    <p>Exclusive 40-seat VIP theaters featuring reclining leather seats and gourmet dining.</p>
+                </article>
+                <article class="service-card">
+                    <h3>Instant Online Booking</h3>
+                    <p>Reserve tickets for same-day international releases online in just a few clicks.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="movies-section" id="whats-on">
+            <h2>What's On - Action Movies</h2>
+            <div class="filter-bar">
+                <div class="filter-buttons">
+                    <span>Select a genre:</span>
+                    <a href="index.html" class="btn active">Action</a>
+                    <a href="drama.html" class="btn">Drama</a>
+                </div>
+                <div class="search-box">
+                    <label for="movieSearch" class="sr-only">Search movies</label>
+                    <input type="search" id="movieSearch" placeholder="Search movies by title...">
+                </div>
+            </div>
+
+            <div class="movies-grid">
+                <article class="card movie-card" data-title="doomsday">
+                    <a href="#doomsday" class="movie-link">
+                        <img src="images/doomsday.jpg" alt="Doomsday Poster">
+                        <h3>Doomsday</h3>
+                    </a>
+                    <p class="duration">2h 30m</p>
+                </article>
+
+                <article class="card movie-card" data-title="the odyssey">
+                    <a href="#odyssey" class="movie-link">
+                        <img src="images/the-odyssey.jpg" alt="The Odyssey Poster">
+                        <h3>The Odyssey</h3>
+                    </a>
+                    <p class="duration">2h 53m</p>
+                </article>
+
+                <article class="card movie-card" data-title="dune 3">
+                    <a href="#dune-3" class="movie-link">
+                        <img src="images/dune-3.jpg" alt="Dune 3 Poster">
+                        <h3>Dune 3</h3>
+                    </a>
+                    <p class="duration">2h 30m</p>
+                </article>
+
+                <article class="card movie-card" data-title="spider-man brand new day">
+                    <a href="#spider-man" class="movie-link">
+                        <img src="images/spiderman-brand-new-day.jpg" alt="Spider-Man: Brand New Day Poster">
+                        <h3>Spider-Man: Brand New Day</h3>
+                    </a>
+                    <p class="duration">2h 28m</p>
+                </article>
+
+                <article class="card movie-card" data-title="the hunger games">
+                    <a href="#hunger-games" class="movie-link">
+                        <img src="images/the-hunger-games.jpg" alt="The Hunger Games Poster">
+                        <h3>The Hunger Games</h3>
+                    </a>
+                    <p class="duration">2h 22m</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="details-list">
+            <h2>Movie Details</h2>
+
+            <article id="doomsday" class="movie-details">
+                <div class="details-poster">
+                    <img src="images/doomsday.jpg" alt="Doomsday">
+                </div>
+                <div class="details-info">
+                    <h3>Doomsday</h3>
+                    <p><strong>Duration:</strong> 2h 30m</p>
+                    <p><strong>Genre:</strong> Action, Sci-Fi</p>
+                    <p><strong>Director:</strong> Neil Marshall</p>
+                    <p><strong>Cast:</strong> Rhona Mitra, Bob Hoskins, Malcolm McDowell</p>
+                    <p><strong>Synopsis:</strong> Heroes from three different worlds must unite when they're thrust together to confront a catastrophic danger that could destroy everything they know.</p>
+                    <ul>
+                        <li>Release Date: 2008</li>
+                        <li>Rating: 6.3/10</li>
+                        <li>Language: English</li>
+                    </ul>
+                </div>
+            </article>
+
+            <article id="odyssey" class="movie-details">
+                <div class="details-poster">
+                    <img src="images/the-odyssey.jpg" alt="The Odyssey">
+                </div>
+                <div class="details-info">
+                    <h3>The Odyssey</h3>
+                    <p><strong>Duration:</strong> 2h 53m</p>
+                    <p><strong>Genre:</strong> Action, Adventure, Fantasy</p>
+                    <p><strong>Director:</strong> Christopher Nolan</p>
+                    <p><strong>Cast:</strong> Matt Damon, Tom Holland, Anne Hathaway, Robert Pattinson, Lupita Nyong'o, Zendaya, Charlize Theron, Jon Bernthal, Benny Safdie</p>
+                    <p><strong>Synopsis:</strong> Following the Trojan War, Odysseus, the legendary King of Ithaca, embarks on a perilous journey home. Along the way, he must confront vengeful gods, mythological monsters, and trials of temptation while his wife Penelope and son Telemachus fend off ruthless suitors back in Ithaca.</p>
+                    <ul>
+                        <li>Release Date: July 17, 2026</li>
+                        <li>Rating: 8.4/10</li>
+                        <li>Language: English</li>
+                    </ul>
+                </div>
+            </article>
+
+            <article id="dune-3" class="movie-details">
+                <div class="details-poster">
+                    <img src="images/dune-3.jpg" alt="Dune 3">
+                </div>
+                <div class="details-info">
+                    <h3>Dune 3</h3>
+                    <p><strong>Duration:</strong> 2h 30m</p>
+                    <p><strong>Genre:</strong> Action, Sci-Fi</p>
+                    <p><strong>Director:</strong> Denis Villeneuve</p>
+                    <p><strong>Cast:</strong> Timothée Chalamet, Zendaya, Rebecca Ferguson</p>
+                    <p><strong>Synopsis:</strong> Paul Atreides unites with the Fremen in their fight against the oppressive rule of the Harkonnens.</p>
+                    <ul>
+                        <li>Release Date: 2026</li>
+                        <li>Rating: 8.5/10</li>
+                        <li>Language: English</li>
+                    </ul>
+                </div>
+            </article>
+
+            <article id="spider-man" class="movie-details">
+                <div class="details-poster">
+                    <img src="images/spiderman-brand-new-day.jpg" alt="Spider-Man: Brand New Day">
+                </div>
+                <div class="details-info">
+                    <h3>Spider-Man: Brand New Day</h3>
+                    <p><strong>Duration:</strong> 2h 28m</p>
+                    <p><strong>Genre:</strong> Action, Adventure, Fantasy, Sci-Fi</p>
+                    <p><strong>Director:</strong> Jon Watts</p>
+                    <p><strong>Cast:</strong> Tom Holland, Zendaya, Benedict Cumberbatch, Jacob Batalon, Jon Favreau, Jamie Foxx, Willem Dafoe, Alfred Molina, Andrew Garfield, Tobey Maguire</p>
+                    <p><strong>Synopsis:</strong> With Spider-Man's identity now revealed, Peter asks Doctor Strange for help. When a spell goes wrong, dangerous foes from other worlds start to appear, forcing Peter to discover what it truly means to be Spider-Man.</p>
+                    <ul>
+                        <li>Release Date: December 4, 2026</li>
+                        <li>Rating: 8.2/10</li>
+                        <li>Language: English</li>
+                    </ul>
+                </div>
+            </article>
+
+            <article id="hunger-games" class="movie-details">
+                <div class="details-poster">
+                    <img src="images/the-hunger-games.jpg" alt="The Hunger Games">
+                </div>
+                <div class="details-info">
+                    <h3>The Hunger Games: Sunrise on the Reaping</h3>
+                    <p><strong>Duration:</strong> 2h 22m</p>
+                    <p><strong>Genre:</strong> Action, Adventure, Sci-Fi, Thriller</p>
+                    <p><strong>Director:</strong> Francis Lawrence</p>
+                    <p><strong>Cast:</strong> Joseph Zada, McKenna Grace, Ralph Fiennes, Glenn Close, Elle Fanning, Maya Hawke</p>
+                    <p><strong>Synopsis:</strong> Set twenty-four years before Katniss Everdeen's story, the 50th Hunger Games begins with double the tributes from each district of Panem fighting for survival.</p>
+                    <ul>
+                        <li>Release Date: November 20, 2026</li>
+                        <li>Rating: 7.8/10</li>
+                        <li>Language: English</li>
+                    </ul>
+                </div>
+            </article>
+        </section>
+
+        <section class="booking-section" id="booking">
+            <h2>Book Your Ticket</h2>
+            <form id="bookingForm" class="inline-form">
+                <div class="form-field">
+                    <label for="film">Choose a film:</label>
+                    <select name="film" id="film">
+                        <option value="Doomsday">Doomsday</option>
+                        <option value="The Odyssey">The Odyssey</option>
+                        <option value="Dune 3">Dune 3</option>
+                        <option value="Spider-Man: Brand New Day">Spider-Man: Brand New Day</option>
+                        <option value="The Hunger Games">The Hunger Games</option>
+                    </select>
+                </div>
+
+                <div class="form-field">
+                    <label for="register">Your name:</label>
+                    <input type="text" name="register" id="register" placeholder="Enter your name" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="email">Your email:</label>
+                    <input type="email" name="email" id="email" placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="phone">Your phone:</label>
+                    <input type="tel" name="phone" id="phone" placeholder="Enter your phone" required>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Book Now</button>
+            </form>
+            <p id="bookingFeedback" class="form-feedback" aria-live="polite"></p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Sumer Cinema</h3>
+                <p>Experience the magic of the silver screen with 4K Laser projection and Dolby Atmos sound across Iraq.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home &amp; Action</a></li>
+                    <li><a href="drama.html">Drama Movies</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Info</h4>
+                <p>Baghdad, Iraq</p>
+                <p>Phone: +964 770 000 0000</p>
+                <p>Email: info@sumercinema.com</p>
+            </div>
+        </div>
+        <p class="footer-copy">&copy; 2026 Sumer Cinema. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

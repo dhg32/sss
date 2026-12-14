@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sumer Cinema - Drama Movies</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <a href="index.html" class="brand">
+            <img src="images/sumer-logo.jpg" alt="Sumer Cinema Logo" class="brand-logo">
+            <span class="brand-name">Sumer Cinema</span>
+        </a>
+        <nav class="main-nav" aria-label="Main Navigation">
+            <a href="index.html">Home</a>
+            <a href="drama.html" class="active">Drama</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="signin.html">Sign In</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="movies-section">
+            <h1>Drama Movies</h1>
+            <div class="filter-bar">
+                <div class="filter-buttons">
+                    <span>Select a genre:</span>
+                    <a href="index.html" class="btn">Action</a>
+                    <a href="drama.html" class="btn active">Drama</a>
+                </div>
+                <div class="search-box">
+                    <label for="movieSearch" class="sr-only">Search movies</label>
+                    <input type="search" id="movieSearch" placeholder="Search drama movies...">
+                </div>
+            </div>
+
+            <div class="movies-grid">
+                <article class="card movie-card" data-title="obsession">
+                    <a href="#obsession" class="movie-link">
+                        <img src="images/obsession.jpg" alt="Obsession Poster">
+                        <h3>Obsession</h3>
+                    </a>
+                    <p class="duration">2h 30m</p>
+                </article>
+
+                <article class="card movie-card" data-title="project hail mary">
+                    <a href="#project-hail-mary" class="movie-link">
+                        <img src="images/project-hail-mary.jpg" alt="Project Hail Mary Poster">
+                        <h3>Project Hail Mary</h3>
+                    </a>
+                    <p class="duration">2h 36m</p>
+                </article>
+
+                <article class="card movie-card" data-title="28 years later">
+                    <a href="#years-later" class="movie-link">
+                        <img src="images/28-years-later.jpg" alt="28 Years Later Poster">
+                        <h3>28 Years Later</h3>
+                    </a>
+                    <p class="duration">1h 49m</p>
+                </article>
+
+                <article class="card movie-card" data-title="the drama">
+                    <a href="#the-drama" class="movie-link">
+                        <img src="images/drama.jpg" alt="The Drama Poster">
+                        <h3>The Drama</h3>
+                    </a>
+                    <p class="duration">1h 45m</p>
+                </article>
+
+                <article class="card movie-card" data-title="fjord">
+                    <a href="#fjord" class="movie-link">
+                        <img src="images/fjord.webp" alt="Fjord Poster">
+                        <h3>Fjord</h3>
+                    </a>
+                    <p class="duration">2h 26m</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="details-list">
+            <h2>Movie Details</h2>
+
+            <article id="obsession" class="movie-details">
+                <div class="details-poster">
+                    <img src="images/obsession.jpg" alt="Obsession">
+                </div>
+                <div class="details-info">
+                    <h3>Obsession</h3>
+                    <p><strong>Duration:</strong> 2h 30m</p>
+                    <p><strong>Genre:</strong> Thriller, Drama</p>
+                    <p><strong>Director:</strong> Curry Barker</p>
+                    <p><strong>Cast:</strong> Michael Johnston, Inde Navarrette, Cooper Tomlinson</p>
+                    <p><strong>Synopsis:</strong> A gripping psychological drama exploring the consequences of a mysterious wish that spirals out of control.</p>
+                    <ul>
+                        <li>Release Date: May 15, 2026</li>
+                        <li>Rating: 7.2/10</li>
+                        <li>Language: English</li>
+                    </ul>
+                </div>
+            </article>
+
+            <article id="project-hail-mary" class="movie-details">
+                <div class="details-poster">
+                    <img src="images/project-hail-mary.jpg" alt="Project Hail Mary">
+                </div>
+                <div class="details-info">
+                    <h3>Project Hail Mary</h3>
+                    <p><strong>Duration:</strong> 2h 36m</p>
+                    <p><strong>Genre:</strong> Sci-Fi, Adventure, Drama</p>
+                    <p><strong>Director:</strong> Phil Lord, Christopher Miller</p>
+                    <p><strong>Cast:</strong> Ryan Gosling, Sandra Hüller, Lionel Boyce, Ken Leung, Milana Vayntrub</p>
+                    <p><strong>Synopsis:</strong> Science teacher Ryland Grace wakes up on a spaceship light-years from home with no memory of who he is or how he got there. As his memory slowly returns, he uncovers his mission to save the sun from dying out.</p>
+                    <ul>
+                        <li>Release Date: March 20, 2026</li>
+                        <li>Rating: 8.4/10</li>
+                        <li>Language: English</li>
+                    </ul>
+                </div>
+            </article>
+
+            <article id="years-later" class="movie-details">
+                <div class="details-poster">
+                    <img src="images/28-years-later.jpg" alt="28 Years Later">
+                </div>
+                <div class="details-info">
+                    <h3>28 Years Later: The Bone Temple</h3>
+                    <p><strong>Duration:</strong> 1h 49m</p>
+                    <p><strong>Genre:</strong> Horror, Sci-Fi, Thriller</p>
+                    <p><strong>Director:</strong> Nia DaCosta</p>
+                    <p><strong>Cast:</strong> Ralph Fiennes, Jack O'Connell, Alfie Williams, Erin Kellyman, Chi Lewis-Parry</p>
+                    <p><strong>Synopsis:</strong> In a post-apocalyptic Britain ravaged by the Rage virus, survivors navigate terrifying new threats as Dr. Kelson makes a shocking discovery that could alter the fate of humanity.</p>
+                    <ul>
+                        <li>Release Date: January 14, 2026</li>
+                        <li>Rating: 7.4/10</li>
+                        <li>Language: English</li>
+                    </ul>
+                </div>
+            </article>
+
+            <article id="the-drama" class="movie-details">
+                <div class="details-poster">
+                    <img src="images/drama.jpg" alt="The Drama">
+                </div>
+                <div class="details-info">
+                    <h3>The Drama</h3>
+                    <p><strong>Duration:</strong> 1h 45m</p>
+                    <p><strong>Genre:</strong> Drama, Romance, Comedy</p>
+                    <p><strong>Director:</strong> Kristoffer Borgli</p>
+                    <p><strong>Cast:</strong> Zendaya, Robert Pattinson, Mamoudou Athie, Alana Haim, Hailey Gates</p>
+                    <p><strong>Synopsis:</strong> Just days before their wedding, a happily engaged couple's relationship is thrown into chaos when an unexpected revelation derails their plans and forces them to confront hidden truths about love and commitment.</p>
+                    <ul>
+                        <li>Release Date: April 3, 2026</li>
+                        <li>Rating: 7.5/10</li>
+                        <li>Language: English</li>
+                    </ul>
+                </div>
+            </article>
+
+            <article id="fjord" class="movie-details">
+                <div class="details-poster">
+                    <img src="images/fjord.webp" alt="Fjord">
+                </div>
+                <div class="details-info">
+                    <h3>Fjord</h3>
+                    <p><strong>Duration:</strong> 2h 26m</p>
+                    <p><strong>Genre:</strong> Drama, Thriller</p>
+                    <p><strong>Director:</strong> Cristian Mungiu</p>
+                    <p><strong>Cast:</strong> Sebastian Stan, Renate Reinsve, Lisa Carlehed, Ellen Dorrit Petersen, Lisa Loven Kongsli, Vanessa Ceban</p>
+                    <p><strong>Synopsis:</strong> Mihai and Lisbet Gheorghiu move with their children from Romania to a remote Norwegian fjord village, where cultural and value clashes with neighbors and local authorities trigger a tense legal and family crisis.</p>
+                    <ul>
+                        <li>Release Date: May 18, 2026</li>
+                        <li>Rating: 7.5/10</li>
+                        <li>Language: Norwegian, English, Romanian, Swedish</li>
+                    </ul>
+                </div>
+            </article>
+        </section>
+
+        <section class="booking-section" id="booking">
+            <h2>Book Your Ticket</h2>
+            <form id="bookingForm" class="inline-form">
+                <div class="form-field">
+                    <label for="film">Choose a film:</label>
+                    <select name="film" id="film">
+                        <option value="Obsession">Obsession</option>
+                        <option value="Project Hail Mary">Project Hail Mary</option>
+                        <option value="28 Years Later">28 Years Later</option>
+                        <option value="The Drama">The Drama</option>
+                        <option value="Fjord">Fjord</option>
+                    </select>
+                </div>
+
+                <div class="form-field">
+                    <label for="register">Your name:</label>
+                    <input type="text" name="register" id="register" placeholder="Enter your name" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="email">Your email:</label>
+                    <input type="email" name="email" id="email" placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="phone">Your phone:</label>
+                    <input type="tel" name="phone" id="phone" placeholder="Enter your phone" required>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Book Now</button>
+            </form>
+            <p id="bookingFeedback" class="form-feedback" aria-live="polite"></p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Sumer Cinema</h3>
+                <p>Experience the magic of the silver screen with 4K Laser projection and Dolby Atmos sound across Iraq.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home &amp; Action</a></li>
+                    <li><a href="drama.html">Drama Movies</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Info</h4>
+                <p>Baghdad, Iraq</p>
+                <p>Phone: +964 770 000 0000</p>
+                <p>Email: info@sumercinema.com</p>
+            </div>
+        </div>
+        <p class="footer-copy">&copy; 2026 Sumer Cinema. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
